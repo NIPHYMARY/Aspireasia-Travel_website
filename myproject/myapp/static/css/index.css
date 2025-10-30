@@ -1,0 +1,674 @@
+   @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Tagesschrift&display=swap'); 
+
+body.tagesschrift-regular {
+   font-family: "Tagesschrift", system-ui;
+   font-weight: 400;
+   font-style: normal;
+   background: black;
+ }
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header Section */
+
+
+header {
+   background-color:black;
+  color: white;
+  padding: 10px;
+  display: flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+   align-items: center; 
+  
+  
+
+}
+
+.header .contactinfo {
+ display: flex;
+ gap: 20px;
+}
+.header nav{
+  display: flex;
+  gap:20px;
+
+}
+.header nav a{
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+ .contact-info span {
+  display:contents;
+  margin: 1px 0; 
+  font-size: 16px;
+  color:white;
+  text-align: left;
+  
+} 
+
+.contact-info i {
+  margin-right: 8px;
+  color:white;
+  
+}
+
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #ffd700;
+}
+.Aspiralogo {
+  text-align: left;
+  margin: 20px 0;
+  margin-left: 1%;
+}
+
+.navbar ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 20px;
+  padding: 10px 0;
+}
+
+.navbar a {
+  color: rgb(7, 0, 0);
+  text-decoration: none;
+  font-weight: bold;
+   font-style:initial ;
+ 
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+  color: rgb(221, 189, 10);
+  
+} 
+/* .navbar {
+  background-color: rgba(0, 0, 0, 0.7); /* Semi-transparent black */
+  /* padding: 15px 30px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  font-family: 'Segoe UI', sans-serif;
+  position: relative;
+  text-align: center;
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: color 0.3s ease, transform 0.3s ease;
+  position: relative;
+}
+
+.navbar a::after {
+  content: '';
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: -4px;
+  left: 0;
+  background-color: #ffd700; Golden underline */
+   /* transition: width 0.3s ease; */
+ /* }  */
+ 
+.navbar a:hover {
+  color: #ffd700;
+  transform: scale(1.05);
+}
+
+/* .navbar a:hover::after { */
+  /* width: 100%; */
+/* }  */
+
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+
+.homeslider {
+  position: relative;
+  overflow: hidden;
+}
+
+
+.slider {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+}
+
+
+.slide {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+
+/* Active slide */
+.slide.active {
+  opacity: 1;
+  z-index: 1;
+}
+
+/* Video styling */
+.slide video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* video::-webkit-media-controls {
+  display: none !important;
+} */
+
+/* Text overlay */
+.slide-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+  /* background: rgba(0, 0, 0, 0.4); */
+  padding: 20px 40px;
+  border-radius: 10px;
+}
+
+.slide-content h2 {
+  font-size: 1.5rem;
+  margin: 10px 0;
+  font-style: normal;
+}
+
+.slide-content p {
+  font-size: 3.2rem;
+  margin: 10px 0;
+  font-style:initial;
+  font-family: 'Tagesschrift', sans-serif;
+}
+
+/* Navigation arrow */
+.slide-nav {
+  position: absolute;
+  top: 50%;
+  right: 30px;
+  transform: translateY(-50%);
+  z-index: 2;
+}
+
+.slide-nav a {
+  color: #fff;
+  font-size: 2rem;
+  text-decoration: none;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 10px;
+  border-radius: 50%;
+  transition:  0.3s;
+} 
+
+.carousel-nav a:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+@keyframes slideVideo {
+    0% {
+      transform: translateX(-100%);
+    }
+    50% {
+      transform: translateX(0%);
+    }
+    100% {
+      transform: translateX(100%);
+    }
+  }
+
+/* 
+.bookingcom {
+  background-color: #fff;
+  padding: 40px 20px;
+  text-align: row;
+  
+}
+
+.booking h2 {
+  
+  background-image:url("../img/blackwomen.jpg");
+    background-size: cover;
+  background-position: center;
+  height: 100vh;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  /* text-align: center; */
+  /* padding: 0 20px;
+}
+.booking h1 {
+  background-image:url("../img/blackwomen.jpg");
+  background-size: cover;
+  background-position: center;
+  
+  color: white;
+
+  
+}
+.booking p{
+  background-image:url("../img/blackwomen.jpg"); */
+/* } */
+ 
+
+
+/* /* Booking Section */
+/* .booking {
+  background-image: url("../img/blackwomen.jpg");
+  background-size: cover;
+  width: 75%;
+  height: 100%;
+  background-position: center;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin:50% 100% 50% 100% ; 
+  
+ 
+}
+
+.booking .content {
+  color: white;
+  width: 40%;
+}
+
+.booking .content h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.booking .content p {
+  font-size: 14px;
+} */
+.booking-section {
+  background-image: url("../img/blackgirl.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  width: 85%;              /* Full width of parent */
+  height: 85vh;            /* Full viewport height */
+  margin: 80px 80px;         /* Center horizontally if needed */
+  padding: 50px 50px;
+
+   display:flex;
+  justify-content: space-between;
+  align-items: center; 
+}
+.booking .content {
+  color: white;
+  width: 40%;
+}
+
+
+/* body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: url('your-beach-image.jpg') no-repeat center center/cover;
+  color: #fff;
+} */
+
+.booking-section {
+  display: flex;
+  justify-content: space-between;
+  padding: 4rem;
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+
+.booking-form  {
+  /* background-color: rgba(255, 255, 255, 0.1); */
+  padding: 5px;
+  border-radius: 5px;
+  max-width: 50%;
+  display:grid;
+  grid-template-columns: repeat(2,1fr);
+  /* flex-direction: row; */
+  gap: 1rem;
+  margin: 2px;
+
+}
+.booking-heading{
+  color: white;
+}
+.booking-title{
+  color: white;
+}
+.booking-description {
+  color: white;
+  text-align: justify;
+}
+.form-heading {
+  font-size: 28px;
+  margin-bottom: 30px;
+  text-align: center;
+  color:white;
+}
+  /* .planatrip h1{
+  color:white;
+  
+} */
+ .form-row {
+  display: flex;
+  gap: 15px; /* boxukalude idayil space */
+}
+
+.form-row .form-group {
+  flex: 1; /* equal width ayi tharum */
+  display: flex;
+  flex-direction: column;
+}
+
+.form-row input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+  padding: 0.8rem;
+  border: none;
+  border-radius: 1px;
+  font-size: 1rem;
+  background-color: #fff;
+  color: #000;
+}
+
+.booking-form button {
+  padding: 1rem;
+  background-color: transparent;
+  border:none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  color:white;
+  border-color: white;
+  /* transition: background 0.3s ease; */
+}
+
+.booking button:hover {
+  background-color: #ffa500;
+}
+
+
+/* About Us */
+.aboutus {
+  display: flex;                /* image + text side by side */
+  align-items: center;          /* vertically center */
+  justify-content: center;
+  gap: 40px;                    /* space between image & text */
+  padding: 60px 80px;
+  background: #f9f9f9;
+  border-radius: 20px;
+}
+
+/* image style */
+.peopleimg img {
+  width: 600px;                 /* adjust as you like */
+  max-width: 100%;
+  border-radius: 1px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* text style */
+.aboutus-text {
+  max-width: 600px;
+  text-align: justify;
+  color:yellow;
+}
+
+.aboutus-text h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+  color: black;
+  font-family: "Segoe UI", Roboto, Helvetica, sans-serif;
+}
+
+.aboutus-text p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 12px;
+  color: #555;
+}
+
+.aboutus-text .read-more {
+  padding: 10px 20px;
+  background: orange;
+  color:black;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.aboutus-text .read-more:hover {
+  background:white;
+}
+
+.services {
+  padding: 60px 20px;
+  background-color: #fff;
+  text-align: center;
+}
+.section-title1{
+  font-size: large;
+}
+
+.section-title {
+  font-size: 2.5em;
+  margin-bottom: 40px;
+  color: #333;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.service-card {
+  background-color: #e6f0ff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+}
+
+.icon {
+  font-size: 2.5em;
+  margin-bottom: 15px;
+}
+
+.service-card h2 {
+  font-size: 1.4em;
+  color:#0056b3;
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  font-size: 1em;
+  color: #555;
+  line-height: 1.6;
+}
+/* Hotel Deals */
+.dealsheading h1{
+  font-size: larger;
+  color: orange;
+  text-align: center;
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+.dealsheading h2{
+  font-size: 2rem;
+  color: dark rgb(2, 2, 42);
+  text-align: center;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.hoteldeallist {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  padding: 2rem;
+  background: linear-gradient(to right, #e0f7fa, #fff);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.hoteldeals {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 380px;
+  padding: 1rem;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.hoteldeals:hover {
+  transform: translateY(-5px);
+}
+
+.hoteldeals img {
+  border-radius: none;
+  object-fit: cover;
+  margin-bottom: none;
+}
+
+.hoteldeals h1 {
+  font-size: 1.2rem;
+  color: orange;
+  margin-bottom: 0.5rem;
+}
+
+.hoteldeals p {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 1rem;
+}
+
+.requestoffer {
+  background-color: orange;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.requestoffer:hover {
+  background-color: #004d40;
+}
+
+
+/* Quick Links */
+.quicklinks {
+  background-color: #00030f;
+  color: white;
+  padding: 40px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: space-around;
+}
+
+.quicklink a {
+  display: block;
+  color: white;
+  margin: 5px 0;
+  text-decoration: none;
+}
+
+.quicklink a:hover {
+  text-decoration: underline;
+} 
+
+ .Address h3 {
+  margin-top: 10px;
+} 
+
+ .contact-section a {
+  color: #007BFF;
+  text-decoration: none;
+} 
+
+ .contact-section a:hover {
+  text-decoration: underline;
+} 
+
+/* Footer */
+footer {
+  background-color: #222;
+  color: #aaa;
+  text-align: center;
+  padding: 10px;
+  font-size: 12px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .quicklinks {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .slide-content {
+    position: static;
+    background: none;
+    color: #333;
+    padding: 0;
+  }
+
+footer{
+    background-color: black;
+    padding:2%;
+    text-align:center;
+  text-align:white; 
+}
+}

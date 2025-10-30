@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% load static %}
+    <title>Aspira Asia</title>
+    <link rel="stylesheet" href="{% static 'css/index.css' %}">
+    <link rel="stylesheet" href="https://cdn.lineicons.com/4.0/lineicons.css" />
+    
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css"> -->
+</head>
+<body>
+    <header >
+      <!-- <section class="contactinfo"> -->
+      <div class="contact-info ">
+
+        <span><i class=" fa-solid fa-phone"></i> +91 9061973904</span>
+        <span><i class="fa-solid fa-envelope"></i> booking@aspireasia.org</span>
+      </div>
+      <nav>
+      <!-- <div class="social-media"> -->
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+
+      </nav>
+       
+    </header>
+      
+
+         <section class="homeslider 1"> 
+        <div class="Aspiralogo">
+            <img src="{% static 'img/AUDH-LOGO-01.png' %}" width="100" height="100">
+        </div>
+
+        
+        
+            <nav class="navbar">
+                <ul>
+                    <li><a href="{% url 'index' %}">Home</a></li>
+                    <li><a href="{% url 'about' %}">About </a></li>
+                    <li><a href="{% url 'services'%}">Services</a></li>
+                    <li><a href="{% url 'destination'%}">Destinations</a></li>
+                    <li><a href="{% url 'wedding'%}">Wedding</a></li>
+                    <li><a href="{%url 'contact' %}">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+         </section>
+ 
+    <section class="homeslider">
+        <div class="slider">
+  <div class="slides">
+    <div class="slide active">
+           <!-- <video width="1500" height="" controls> 
+  <source src="{% static 'video/video4.mp4' %}" type="video/mp4">
+</video> -->
+<video width="1500" autoplay muted loop playsinline>
+  <source src="{% static 'video/video4.mp4' %}" type="video/mp4">
+</video>
+
+
+      <div class="slide-content">
+        <h2>Discover Amazing Destinations!</h2>
+        <p>Amazing Diversity on Travel</p>
+        <h2>For Your Vacations</h2>
+      </div>
+    </div>
+    <div class="slide">
+    
+
+      <!-- <video width="1500" height="" controls>            //autoplay loop muted
+  <source src="{% static 'video/video2.mp4' %}" type="video/mp4">
+</video> -->
+<video width="1500" autoplay muted loop playsinline>
+  <source src="{% static 'video/video3.mp4' %}" type="video/mp4">
+</video>
+
+      <div class="slide-content">
+        <h2>Discover Amazing Destinations!</h2>
+        <p>Unforgettable Memories</p>
+        <h2>Plan Your Trip Today</h2>
+      </div>
+    </div>
+    <div class="slide">
+      <!-- <video width="1500" height="" controls> 
+  <source src="{% static 'video/video3.mp4' %}" type="video/mp4">
+</video> -->
+<video width="1500" autoplay muted loop playsinline>
+  <source src="{% static 'video/video2.mp4' %}" type="video/mp4">
+</video>
+
+
+      <div class="slide-content">
+        <h2>Discover Amazing Destinations!</h2>
+        <p>Explore Hidden Treasures</p>
+        <h2>Your Journey Awaits</h2>
+      </div>
+    </div>
+  </div>
+  <div class="carousel-nav">
+                                                             
+    <a href="#" class="next"><i class="fa-solid fa-chevron-right"></i></a>
+  </div>
+</div>
+    </section>
+    <script>
+  let currentSlide = 0;
+  const slides = document.querySelectorAll('.slide');
+
+  function showSlide(index) {
+    slides.forEach((slide, i) => {
+      slide.classList.remove('active');
+      if (i === index) {
+        slide.classList.add('active');
+      }
+    });
+  }
+
+  function nextSlide() {
+    currentSlide = (currentSlide + 1) % slides.length;
+    showSlide(currentSlide);
+  }
+
+  // Auto-slide every 5 seconds
+  setInterval(nextSlide, 10000);
+
+  // Show the first slide initially
+  showSlide(currentSlide);
+</script>
+
+    <!-- <section class="booking">
+        <div class="content">
+            <h2>BOOKING</h2>
+            <h1 class="book">Book Your Dream Holiday with Us</h1>
+            <p class="paragraph" >to turn your travel dreams into reality?
+                 Let us help you create unforgettable
+                  experiences with ease and perfection.
+                   Please fill out the form below,
+                    and our team will get back to you
+                     with a customized itinerary tailored 
+                     to your preferences.</p>
+         </div>
+    
+          <h1 class="plan">Plan A Trip </h1>
+        <form class="planatrip">
+                <input type="text" name="name" placeholder="Your Name">
+                <input type="email" name="email" placeholder="Email" style="display: inline-block;">
+                <input type="tel" name="whatsapp" placeholder="Whatsapp Number">
+                <input type="text" name="departureCity" placeholder="Departure City">
+                <input type="date" id="checkin" name="checkin">
+                <input type="date" id="checkout" name="checkout">
+                <select name="destination" required>
+                <option value="" disabled selected hidden>Destination</option>
+                <option value="maldives">Maldives</option>
+                <option value="dubai">Dubai</option>
+                <option value="thailand">Thailand</option>
+                <option value="sri-lanka">Sri Lanka</option>
+                <option value="malaysia">Malaysia</option>
+                </select>
+                <input type="number" name="budget" placeholder="Approx Budget">
+                <textarea name="specialRequest" placeholder="special Request"></textarea>
+                <button type="submit">Book Now</button>
+        </form>
+  </section> -->
+  <section class="booking-section">
+  <div class="booking-intro">
+    <h2 class="booking-heading">BOOKING</h2>
+    <h1 class="booking-title">Book Your Dream Holiday with Us</h1>
+    <p class="booking-description">
+      To turn your travel dreams into reality, let us help you create unforgettable
+      experiences with ease and perfection. Please fill out the form below,
+      and our team will get back to you with a customized itinerary tailored 
+      to your preferences.
+    </p>
+  </div>
+
+  <div class="booking-form-wrapper">
+    <h2 class="form-heading">Plan a Trip</h2>
+    <form class="booking-form">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Email" required>
+      <input type="tel" name="whatsapp" placeholder="Whatsapp Number">
+      <input type="text" name="departureCity" placeholder="Departure City">
+      
+      <!-- <div class="date-group">
+        <input type="date" id="checkin" name="checkin">
+        <input type="date" id="checkout" name="checkout">
+      </div> -->
+      <div class="form-row">
+  <div class="form-group">
+    <label>Check-in Date</label>
+    <input type="date" name="checkin">
+  </div>
+  <div class="form-group">
+    <label>Check-out Date</label>
+    <input type="date" name="checkout">
+  </div>
+</div>
+
+      <select name="destination" required>
+        <option value="" disabled selected hidden>Destination</option>
+        <option value="maldives">Maldives</option>
+        <option value="dubai">Dubai</option>
+        <option value="thailand">Thailand</option>
+        <option value="sri-lanka">Sri Lanka</option>
+        <option value="malaysia">Malaysia</option>
+      </select>
+
+      <input type="number" name="budget" placeholder="Approx Budget">
+      <textarea name="specialRequest" placeholder="Special Request"></textarea>
+      <button type="submit">Book Now</button>
+    </form>
+  </div>
+</section>
+<!-- <section class="aboutus"> -->
+     <section class="aboutus">
+  <div class="peopleimg">
+    <img src="{% static 'img/3people.jpg' %}" alt="About Us">
+  </div> 
+
+  <div class="aboutus-text">
+    <h2>
+      <span class="about-us-label">ABOUT US</span><br>
+      <span class="welcome-text">Welcome to <span class="company-name">Aspire Asia</span></span>
+    </h2>
+
+    <p>
+      At Aspire Asia, we offer unforgettable vacation experiences, curated just for you.
+       Whether you're looking for adventure or relaxation, we ensure every trip is special.
+    </p>
+
+    <p>
+      Our team is dedicated to providing you with the best destinations, seamless booking, 
+      and personalized services. We are here to turn your dream holiday into a reality.
+    </p>
+<!-- 
+    <p id="moreText" style="display: none;">
+      With our vast selection of destinations and tailor-made itineraries, you can explore
+       hidden gems or visit the world’s most famous landmarks. Our services are designed to
+        make your vacation stress-free and filled with joy from start to finish.
+    </p> -->
+
+    <!-- <button onclick="toggleText()" class="read-more">Read More</button> -->
+
+    <a href="{% url 'about' %}">
+      <button class="read-more">Read More</button>
+    </a>
+  </div>
+</section>
+
+<script>
+  function toggleText() {
+    const moreText = document.getElementById("moreText");
+    const button = event.target;
+
+    if (moreText.style.display === "none") {
+      moreText.style.display = "block";
+      button.textContent = "Read Less";
+    } else {
+      moreText.style.display = "none";
+      button.textContent = "Read More";
+    }
+  }
+</script>
+
+<section class="services">
+    <h1 class="section-title">What We Offer</h1>
+    <div class="service-grid">
+      <div class="service-card">
+        <div class="icon">🌍</div>
+        <h2>WorldWide Tours</h2>
+        <p>Explore breathtaking destinations across the globe with our curated experiences. Discover diverse cultures, stunning landscapes, and unforgettable moments tailored just for you.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon">🏨</div>
+        <h2>Hotel Reservation</h2>
+        <p>Discover luxurious stays with world-class amenities and services. Choose from our personalized services that make every stay unforgettable.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon">🗺</div>
+        <h2>Travel Guides</h2>
+        <p>Discover valuable insights and practical travel tips with our experienced travel guides. From local attractions to hidden gems, we make every journey truly unforgettable.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon">🎉</div>
+        <h2>Event Management</h2>
+        <p>Plan and execute seamless events with our expert management services. From corporate functions to social gatherings, we ensure every detail is taken care of.</p>
+      </div>
+    </div>
+  </section>
+
+<div class="dealsheading">
+  <h1>EXCLUSIVE HOTEL DEALS</h1>
+  <h2>Limited-Time Maldives Hotel Offers</h2>
+</div>
+<!-- </section> -->
+
+ <section class="hoteldeallist">
+ <div class="hoteldeals">
+    <img src="{%  static 'img\maldives1.jpg' %}" width="350" height="250">
+    <h1>Patina Maldives</h1>
+    <p>Experience Timeless Luxury at Patina Maldives – Where Nature Meets Elegance.</p>
+    <button class="requestoffer">Request Offer</button>
+  </div>
+  <div class="hoteldeals">
+    <img src="{%  static 'img\maldives2.jpg' %}" width="350" height="250">
+    <h1>Heritance Aarah</h1>
+    <p>Indulge in Unparalleled Luxury at Heritance Aarah – Where Paradise Meets Perfection!</p>
+        <button class="requestoffer">Request Offer</button>
+  </div>
+  <div class="hoteldeals">
+        <img src="{%  static 'img\maldives3.jpg' %}" width="350" height="250">
+        <h1>Adaaran Prestige Vadoo</h1>
+        <p>Luxury, Romance & Tranquility – Adaaran Prestige Vadoo Awaits</p>
+                <button class="requestoffer">Request Offer</button>
+</div>
+</section>
+<section class="quicklinks">
+  <div class="logoaspireasia">
+      <img src="{% static 'img/AUDH-LOGO-01.png' %}" width="100" height="100">
+      <h1>Aspira Asia</h1>
+  </div>
+  <div class="quicklink">
+    <h1>Quick Links</h1>
+    <a href="about.html"> &gt; About Us</a>
+    <a href="Services.html">&gt;  Services</a>
+    <a href="destinations.html">&gt;  Destination Wedding</a>
+    <a href="contact.html">&gt; Contact Us</a>
+</div>
+<div class="Address">
+  <h1>Address</h1>
+        <div class="location">
+            <h3>&#128205; Dubai, UAE</h3>
+            <p>Al Shraifi 1 Building, Opp Karama Post Office, Shop No. 33, Level G - Al Karama - Dubai - United Arab Emirates</p>
+        </div>
+        <div class="location">
+            <h3> &#128205; Bangalore, India</h3>
+            <p>10th Main Rd, Stage 2, Hoysala Nagar, Indiranagar, Bengaluru, Karnataka 560038</p>
+        </div>
+        <div class="location">
+            <h3>&#128205; Kerala, India</h3>
+            <p>Padiyoor PO Kannur, Kerala, 670703</p>
+        </div>
+        <div class="location">
+            <h3>&#128205; Maldives</h3>
+            <p>M.Cupid, 1st Floor, Kanbaa Aisa Rani Hingun, Malé, Republic of Maldives</p>
+        </div>
+    </div>
+    <div class="contact-section">
+        <h2>Contact</h2>
+        <div class="contact-info">
+            <span>&#128222;</span> +91 9061973904
+        </div>
+        <div class="contact-info">
+            <span>&#128231;</span> <a href="mailto:booking@aspireasia.org">booking@aspireasia.org</a>
+        </div>
+        <div class="contact-info">
+            <span>&#128231;</span> <a href="mailto:sales@aspireasia.org">sales@aspireasia.org</a>
+        </div>
+    </div>
+  <div class="followus">
+
+  
+<!-- <div style="text-align: center; color: white; background-color>                        -->
+  <h2>Follow Us</h2>
+  <a href="https://www.facebook.com" target="_blank" style="margin: 0 10px;"><i class="fab fa-facebook"></i> </a>
+  <a href="https://linkedin.com" target="_blank" style="margin: 0 10px;"><i class="fab fa-linkedin"></i></a>                                                                                                                
+  <a href="https://www.instagram.com" target="_blank" style="margin: 0 10px;"><i class="fab fa-instagram"></i></a>
+  <a href="https://twitter.com" target="_blank" style="margin: 0 10px;"><i class="fab fa-twitter"></i></a>                                                                                                                  
+</div>
+
+
+
+  
+</section>
+<footer><p style="font-size: 12px; color: #aaa;">© 2025 Aspire Asia. All Rights Reserved.</p></footer>
+
+
+</body>
+</html>

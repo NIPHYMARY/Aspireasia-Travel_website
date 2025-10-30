@@ -1,0 +1,264 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Tagesschrift&display=swap'); 
+
+body.tagesschrift-regular {
+   font-family: "Tagesschrift", system-ui;
+   font-weight: 400;
+   font-style: normal;
+   background: black;
+ }
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header Section */
+
+
+header {
+   background-color:black;
+  color: white;
+  padding: 10px;
+  display: flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+   align-items: center; 
+  
+  
+
+}
+
+.header .contactinfo {
+ display: flex;
+ gap: 20px;
+}
+.header nav{
+  display: flex;
+  gap:20px;
+
+}
+.header nav a{
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+ .contact-info span {
+  display:contents;
+  margin: 1px 0; 
+  font-size: 16px;
+  color:white;
+  text-align: left;
+  
+} 
+
+.contact-info i {
+  margin-right: 8px;
+  color:white;
+  
+}
+
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #ffd700;
+}
+.Aspiralogo {
+  text-align: left;
+  margin: 20px 0;
+  margin-left: 1%;
+}
+
+.navbar ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 20px;
+  padding: 10px 0;
+}
+
+.navbar a {
+  color: rgb(7, 0, 0);
+  text-decoration: none;
+  font-weight: bold;
+   font-style:initial ;
+ 
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+  color: rgb(221, 189, 10);
+  
+} 
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+ /* .aboutin {
+ 
+  background-image: url("../img/peoplesitting.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+    width: 100%;              
+  height: 85vh;            
+ background-color: rgba(11, 11, 11, 0.4); 
+  background-blend-mode: overlay;
+  background-size: cover;
+}
+.aboutin h1     {
+  color:white;  
+  text-align: center;
+  padding: 10%;
+  font-family: 'Playfair Display', serif;
+  font-size: 48px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  
+}  */
+.about-banner {
+  
+  width: 100%;
+  height: 85vh;
+  background-image: url("../img/peoplesitting.jpg"); 
+   background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff; 
+  /* background-image: url("../img/peoplesitting.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+    width: 100%;              
+  height: 85vh;            
+ background-color: gray;
+  background-blend-mode: overlay;
+  background-size: cover; */
+}
+
+
+
+.about-banner h1 {
+  font-size: 48px;
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 10px;
+}
+
+.about-banner h2 {
+  font-size: 18px;
+  font-family: 'Roboto', sans-serif;
+}
+
+.about-banner a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.about-banner a:hover {
+  text-decoration: underline;
+  color: hsl(46, 100%, 50%);
+}
+.aboutus {
+  display: flex;                /* image + text side by side */
+  align-items: center;          /* vertically center */
+  justify-content: center;
+  gap: 40px;                    /* space between image & text */
+  padding: 60px 80px;
+  background: #f9f9f9;
+  border-radius: 20px;
+  flex-wrap: wrap;              /* makes layout responsive */
+}
+
+.peopleimg img {
+  width: 600px;
+  max-width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 10px;
+}
+
+.aboutus-text {
+  max-width: 500px;
+  text-align: justify;
+}
+
+.aboutus-text h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+  color: black;
+  font-family: "Segoe UI", Roboto, Helvetica, sans-serif;
+}
+
+.aboutus-text p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: black;
+  padding: 10px 0;
+}
+
+
+
+
+.quicklinks {
+  background-color: #00030f;
+  color: white;
+  padding: 40px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: space-around;
+}
+
+.quicklink a {
+  display: block;
+  color: white;
+  margin: 5px 0;
+  text-decoration: none;
+}
+
+.quicklink a:hover {
+  text-decoration: underline;
+} 
+
+ .Address h3 {
+  margin-top: 10px;
+} 
+
+ .contact-section a {
+  color: #007BFF;
+  text-decoration: none;
+} 
+
+ .contact-section a:hover {
+  text-decoration: underline;
+} 
+
+/* Footer */
+footer {
+  background-color: #222;
+  color: #aaa;
+  text-align: center;
+  padding: 10px;
+  font-size: 12px;
+}
+
